@@ -1,0 +1,14 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main()
+{
+      int a, b;
+      cin >> a >> b;
+
+      // code here
+
+      cout << (a >> b) << " " << (a << b) << '\n';
+
+      return 0;
+}

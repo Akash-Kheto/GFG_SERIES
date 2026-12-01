@@ -2,158 +2,139 @@
 
 # GFG Series — C++ Practice
 
-A structured collection of my **GeeksforGeeks C++ learning solutions**. I am building the fundamentals step by step, starting with input/output and data types, then moving on to problem-solving topics from the GFG Practice portal.
+# 💻 GFG Programming Basics
 
 <p align="center">
-  <a href="https://www.geeksforgeeks.org/explore"><img src="https://img.shields.io/badge/Practice-GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="Practice on GeeksforGeeks"></a>
-  <img src="https://img.shields.io/badge/Language-C%2B%2B17-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++17">
-  <img src="https://img.shields.io/badge/Progress-15%20programs-blue?style=for-the-badge" alt="15 programs">
+  <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=85" alt="Laptop showing code on a developer's desk" width="850">
 </p>
 
-## Quick navigation
+<p align="center">
+  <b>A hands-on C++ learning path from input/output to loops.</b><br>
+  Small examples and GeeksforGeeks practice programs, organized by topic.
+</p>
 
-[📚 Topics](#-topics-and-solutions) · [🗺️ Learning map](#️-learning-map) · [▶️ Run a program](#️-run-a-program) · [📈 Progress](#-progress) · [🔗 GFG Practice](https://www.geeksforgeeks.org/explore)
+<p align="center">
+  <a href="#-learning-path">Learning Path</a> ·
+  <a href="#-explore-the-code">Explore Code</a> ·
+  <a href="#-how-to-run-a-program">How to Run</a>
+</p>
 
-## About this repository
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-C%2B%2B-blue?logo=cplusplus" alt="Language: C++">
+  <img src="https://img.shields.io/badge/Topics-5-6f42c1" alt="5 topics">
+  <img src="https://img.shields.io/badge/Examples-42-green" alt="42 example files">
+  <a href="https://www.geeksforgeeks.org/"><img src="https://img.shields.io/badge/Practice-GeeksforGeeks-2f8d46" alt="Practice on GeeksforGeeks"></a>
+</p>
 
-This repository keeps my C++ practice code organized by topic. Each source file focuses on a small concept or beginner exercise. The GeeksforGeeks [Practice page](https://www.geeksforgeeks.org/explore) lets you browse problems by topic and filter by difficulty, company, and status.
+> Coding photo: [Christopher Gower on Unsplash](https://unsplash.com/photos/a-macbook-with-lines-of-code-on-its-screen-on-a-busy-desk-m_HRfLhgABo).
 
-> These files are my learning solutions and runnable examples. GeeksforGeeks may provide a different function or class template in its online editor; follow the template shown on the individual problem page when submitting there.
+## 🧭 Learning Path
 
-## 📚 Topics and solutions
+| Step | Topic | Practice |
+|:---:|---|---|
+| 01 | [Input and Output](./01_input_output/) | Read input, print output, lines, separators, spaces, quotes |
+| 02 | [Data Types](./02_Data_Types/) | Types, precision, conversion, `auto`, scientific notation |
+| 03 | [Operators](./03_Operators/) | Arithmetic, comparison, logical, bitwise, shifts, casting |
+| 04 | [Conditional Statements](./04_Conditional_statement/) | `if`, `switch`, decisions, and simple conditions |
+| 05 | [Loops](./05_Loop/) | `for`, `while`, range-based loops, `break`, `continue` |
 
-### 01 · Input / Output
+## 🗂️ Explore the Code
 
-| Program | What it practices |
-|---|---|
-| [Start_Coding.cpp](./Programming_Basics/01_input_output/Start_Coding.cpp) | Print a first message (`Hello World`) |
-| [Print_with_Quotes.cpp](./Programming_Basics/01_input_output/Print_with_Quotes.cpp) | Print a fixed string |
-| [Print_with_New_Line.cpp](./Programming_Basics/01_input_output/Print_with_New_Line.cpp) | Print words on separate lines |
-| [Print_With_Space.cpp](./Programming_Basics/01_input_output/Print_With_Space.cpp) | Read and print two strings with a space |
-| [Print_With_Separator.cpp](./Programming_Basics/01_input_output/Print_With_Separator.cpp) | Read two strings and a separator |
-| [Input_Line.cpp](./Programming_Basics/01_input_output/Input_Line.cpp) | Read and print a whole line with `getline` |
-| [Get_Line_and_Ignore.cpp](./Programming_Basics/01_input_output/Get_Line_and_Ignore.cpp) | Mix `getline` with numeric input and clear the newline |
-| [Taking_Input.cpp](./Programming_Basics/01_input_output/Taking_Input.cpp) | Read a string, integer, and float; print the float's floor |
-| [input_boolean_value.cpp](./Programming_Basics/01_input_output/input_boolean_value.cpp) | Convert the text `true` / `false` to `1` / `0` |
-| [Learn_to_Comment.cpp](./Programming_Basics/01_input_output/Learn_to_Comment.cpp) | Practice single-line comments and output |
+Choose a topic below to expand its program list:
 
-### 02 · Data Types and Formatting
+<details>
+<summary><b>01 · Input and Output</b> — 10 programs</summary>
 
-| Program | What it practices |
-|---|---|
-| [Data_Types.cpp](./Programming_Basics/02_Data_Types/Data_Types.cpp) | Declare `int`, `float`, `double`, and `long long` variables |
-| [Type_Conversion.cpp](./Programming_Basics/02_Data_Types/Type_Conversion.cpp) | Convert a `double` to an `int` with `static_cast` |
-| [Auto.cpp](./Programming_Basics/02_Data_Types/Auto.cpp) | Let `auto` infer the result type of an expression |
-| [Learning_to_be_Precise.cpp](./Programming_Basics/02_Data_Types/Learning_to_be_Precise.cpp) | Format a quotient to three decimal places |
-| [Scientific_Format.cpp](./Programming_Basics/02_Data_Types/Scientific_Format.cpp) | Print a number in scientific notation |
+- [Get Line and Ignore](./01_input_output/Get_Line_and_Ignore.cpp)
+- [Input Line](./01_input_output/Input_Line.cpp)
+- [Learn to Comment](./01_input_output/Learn_to_Comment.cpp)
+- [Print with Separator](./01_input_output/Print_With_Separator.cpp)
+- [Print with Space](./01_input_output/Print_With_Space.cpp)
+- [Print with New Line](./01_input_output/Print_with_New_Line.cpp)
+- [Print with Quotes](./01_input_output/Print_with_Quotes.cpp)
+- [Start Coding](./01_input_output/Start_Coding.cpp)
+- [Taking Input](./01_input_output/Taking_Input.cpp)
+- [Input Boolean Value](./01_input_output/input_boolean_value.cpp)
 
-## 🗺️ Learning map
+</details>
 
-```mermaid
-flowchart TD
-    A[GFG C++ Series] --> B[Programming Basics]
-    B --> C[Input and Output]
-    B --> D[Data Types and Formatting]
-    C --> C1[Read lines and tokens]
-    C --> C2[Print and separators]
-    C --> C3[Comments and booleans]
-    D --> D1[Declarations and auto]
-    D --> D2[Type conversion]
-    D --> D3[Precision and scientific format]
-    A --> E[Next: Mathematics and Recursion]
-    E --> F[Arrays and Strings]
-    F --> G[Searching and Sorting]
-    G --> H[Hashing and Two Pointers]
-    H --> I[Linked Lists, Stacks, and Queues]
-    I --> J[Trees, Graphs, and Dynamic Programming]
-    click C1 "./Programming_Basics/01_input_output/Input_Line.cpp" "Open line input example"
-    click C2 "./Programming_Basics/01_input_output/Print_With_Separator.cpp" "Open separator example"
-    click D1 "./Programming_Basics/02_Data_Types/Auto.cpp" "Open auto example"
-    click D2 "./Programming_Basics/02_Data_Types/Type_Conversion.cpp" "Open type conversion example"
-    click D3 "./Programming_Basics/02_Data_Types/Learning_to_be_Precise.cpp" "Open precision example"
-    click E "https://www.geeksforgeeks.org/explore" "Browse GFG Practice"
-    click F "https://www.geeksforgeeks.org/explore" "Browse GFG Practice"
-    click G "https://www.geeksforgeeks.org/explore" "Browse GFG Practice"
-    click H "https://www.geeksforgeeks.org/explore" "Browse GFG Practice"
-    click I "https://www.geeksforgeeks.org/explore" "Browse GFG Practice"
-    click J "https://www.geeksforgeeks.org/explore" "Browse GFG Practice"
-```
+<details>
+<summary><b>02 · Data Types</b> — 5 programs</summary>
 
-The next topics follow the categories available on GFG Explore. Pick a topic and difficulty there, then add your solution under a matching folder.
+- [Auto](./02_Data_Types/Auto.cpp)
+- [Data Types](./02_Data_Types/Data_Types.cpp)
+- [Learning to Be Precise](./02_Data_Types/Learning_to_be_Precise.cpp)
+- [Scientific Format](./02_Data_Types/Scientific_Format.cpp)
+- [Type Conversion](./02_Data_Types/Type_Conversion.cpp)
 
-## ▶️ Run a program
+</details>
 
-You need a C++17 compiler such as `g++`. From the repository root, compile a source file and run it:
+<details>
+<summary><b>03 · Operators</b> — 12 programs</summary>
+
+- [AP](./03_Operators/Ap.cpp)
+- [Arithmetic Operators](./03_Operators/Arithmetic_Operators.cpp)
+- [Bitwise Shift Operators](./03_Operators/Bitwise_Shift_Operators.cpp)
+- [Bitwise Operator](./03_Operators/Bitwise_operator.cpp)
+- [Compare Two Numbers](./03_Operators/Compare_Two_Numbers.cpp)
+- [Evaluate Formula](./03_Operators/Evaluate_formula.cpp)
+- [Logical Operators](./03_Operators/Logical_Operators.cpp)
+- [Sizeof Operator](./03_Operators/Size_of_operator.cpp)
+- [Swap Two](./03_Operators/Swap_two.cpp)
+- [Type Cast and Double It](./03_Operators/Type_Cast_And_Double_It.cpp)
+- [Integer Concatenation](./03_Operators/concatenation_integer.cpp)
+- [Last Digit of a Number](./03_Operators/last_digit_of_a_number.cpp)
+
+</details>
+
+<details>
+<summary><b>04 · Conditional Statements</b> — 8 programs</summary>
+
+- [Calculator](./04_Conditional_statement/Calculator.cpp)
+- [Decision Making](./04_Conditional_statement/Decision_Making.cpp)
+- [Even Odd Game](./04_Conditional_statement/Even_Odd_Game.cpp)
+- [Find Positive or Negative](./04_Conditional_statement/Find_possitive_Negative.cpp)
+- [Switch Statement](./04_Conditional_statement/Switch_statement.cpp)
+- [Fizz Buzz](./04_Conditional_statement/The_Fizz_Buzz.cpp)
+- [If Statement](./04_Conditional_statement/if_statement.cpp)
+- [Vowel or Not](./04_Conditional_statement/vowel_or_not.cpp)
+
+</details>
+
+<details>
+<summary><b>05 · Loops</b> — 7 programs</summary>
+
+- [A to B](./05_Loop/A_to_B.cpp)
+- [Binary to Decimal](./05_Loop/Binary_To_Decimal.cpp)
+- [Break and Continue](./05_Loop/Break_Continue.cpp)
+- [For-Each Loop](./05_Loop/For_Each_Loop.cpp)
+- [For Loop](./05_Loop/For_loop.cpp)
+- [Print GFG](./05_Loop/Print_GFG.cpp)
+- [While Loop](./05_Loop/While_loop.cpp)
+
+</details>
+
+## ▶️ How to Run a Program
+
+Compile any example with a C++ compiler such as g++:
 
 ```bash
-g++ -std=c++17 -Wall -Wextra -O2 Programming_Basics/01_input_output/Input_Line.cpp -o input_line
-./input_line
+g++ -std=c++17 path/to/program.cpp -o program
+./program
 ```
 
-On Windows PowerShell, run the executable with:
+For example:
 
-```powershell
-.\input_line.exe
+```bash
+g++ -std=c++17 05_Loop/Binary_To_Decimal.cpp -o binary_to_decimal
+./binary_to_decimal
 ```
 
-To run a different program, replace the source path and executable name. Some files contain fixed example values; others expect input from the terminal.
+## 🎯 About
 
-## 📈 Progress
-
-| Section | Programs | Status |
-|---|---:|---|
-| Input / Output | 10 | In progress |
-| Data Types and Formatting | 5 | In progress |
-| **Total** | **15** | **Started** |
-
-<!-- Current local folder contains 10 Input/Output and 5 Data Types files. -->
-
-> Progress counts the C++ files currently in the local practice folder. Update this table when adding or reorganizing solutions.
-
-## ✅ Daily practice checklist
-
-- [ ] Choose a problem from [GFG Practice](https://www.geeksforgeeks.org/explore)
-- [ ] Read the statement and try examples by hand
-- [ ] Write a solution and test edge cases
-- [ ] Understand the approach and complexity
-- [ ] Save the source file under its topic folder
-- [ ] Add a link and short note to this README
-
-GitHub displays these as task-list checkboxes. To change them, edit this README and commit the update.
-
-## 📁 Folder structure
-
-```text
-GFG_SERIES/
-├── README.md
-└── Programming_Basics/
-    ├── 01_input_output/
-    │   ├── Get_Line_and_Ignore.cpp
-    │   ├── Input_Line.cpp
-    │   ├── Learn_to_Comment.cpp
-    │   ├── Print_with_New_Line.cpp
-    │   ├── Print_with_Quotes.cpp
-    │   ├── Print_With_Separator.cpp
-    │   ├── Print_With_Space.cpp
-    │   ├── Start_Coding.cpp
-    │   ├── Taking_Input.cpp
-    │   └── input_boolean_value.cpp
-    └── 02_Data_Types/
-        ├── Auto.cpp
-        ├── Data_Types.cpp
-        ├── Learning_to_be_Precise.cpp
-        ├── Scientific_Format.cpp
-        └── Type_Conversion.cpp
-```
-
-## 🔗 Useful links
-
-- [GeeksforGeeks Practice — Explore problems](https://www.geeksforgeeks.org/explore)
-- [GFG C++ practice section](https://www.geeksforgeeks.org/c-plus-plus/)
-- [C++ reference](https://en.cppreference.com/w/cpp.html)
+This folder is a personal learning log for practicing programming fundamentals with short, focused C++ examples and GeeksforGeeks exercises. Browse the topics in order, open a source file, and try changing the input or code to explore what happens.
 
 ---
 
-**Learn one concept, solve one problem, and keep building.**
-
+<p align="center">Made for learning, one small program at a time.</p>
 
